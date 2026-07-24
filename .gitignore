@@ -1,0 +1,46 @@
+# Visual Studio
+.vs/
+
+# Build folders
+**/bin/
+**/obj/
+
+# User-specific files
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+# Rider / ReSharper
+_ReSharper*/
+*.DotSettings.user
+
+# Test results
+TestResults/
+*.trx
+
+# Debug symbols
+*.pdb
+
+# Logs
+*.log
+
+# SQL Server LocalDB / MDF
+*.mdf
+*.ldf
+
+# Publish output
+publish/
+
+# NuGet packages (if stored locally)
+packages/
+
+# OS files
+Thumbs.db
+Desktop.ini
+
+# VS Code
+.vscode/
+
+# JetBrains Rider
+.idea/

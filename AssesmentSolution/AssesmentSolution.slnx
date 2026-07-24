@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="../AssesmentTest/AssesmentTest.csproj" Id="e22d302d-0cea-4abb-8b40-bed877605978" />
+  <Project Path="../BusinessLogic/BusinessLogic.csproj" />
+  <Project Path="../DataAccessLayer/DataAccessLayer.csproj" />
+  <Project Path="AssesmentSolution.csproj" />
+</Solution>
